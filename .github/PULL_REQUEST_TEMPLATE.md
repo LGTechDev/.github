@@ -14,6 +14,12 @@
 - [ ] Intégration
 - [ ] E2E
 
+### 📚 Documentation fonctionnelle
+<!-- Tout changement de comportement met à jour documentation-fonctionnelle/ dans cette PR -->
+- [ ] Mise à jour dans cette PR
+- [ ] Aucun changement de comportement
+- [ ] Module pas encore documenté
+
 ### 📋 QA rapide
 1) 
 2) 
